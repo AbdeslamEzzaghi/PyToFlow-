@@ -1,0 +1,5 @@
+{
+  "name": "Live Flowchart Creator",
+  "description": "A real-time flowchart generator that turns simple text definitions into beautiful SVG diagrams. Edit the code on the left and see your flowchart update instantly on the right. Includes several demo templates to get you started.",
+  "requestFramePermissions": []
+}
